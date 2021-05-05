@@ -13,9 +13,6 @@ or
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
-
-*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
-
 The 2D MonoGame modified by Jose Gomes. The player will move his character around the map trying to pick up coins so he can try a new high score. Meanwhile he has to dodge dangerous asteroids that will kill him on touch and some angry dogs that will hurt the character taking 20% of its life per touch. The main goal is to achieve the highest score possible without dying.   
 
 The game (v0.1) must contain the following general features:
