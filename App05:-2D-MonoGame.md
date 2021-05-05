@@ -41,10 +41,15 @@ The majority of the marks > 70% are for a simple working game.
 ![UseCaseDiagram](https://github.com/BNU-Comp-Mario/App05-2DMonoGame/blob/master/imgwiki/monogame/usecasediagram.PNG)
 # Use Case Descriptions (20 Marks)
 
-##ASD
-ddd
-#CCC
-ccc
+1: Move Character (Player can move the character in 4 directions, North, South, West and East)
+2: Collide With Map Boundaries (The character will not get off the screen)
+3: Pickup Coins (The character is able to collect coins from the map)
+4: Defeat Dogs (The player has to defeat the angry dogs throwing something at them)
+5: Lose Health Points (The character will lose HP per hit)
+6: Die To Asteroids (The player will instantly lose 1 life if he touches one asteroid)
+7: Increase Scores (Score increases by collecting coins and defeating dogs)
+8: Store Scores (Scores will be stored in one XML document)
+9: Quit (Allows the user to quit the game)
 
 # Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
