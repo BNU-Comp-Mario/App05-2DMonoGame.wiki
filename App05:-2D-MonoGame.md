@@ -13,17 +13,20 @@ or
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
+
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
-The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
-5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
-6. One extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
-7. If working in teams the game must contain one level for each team member (e.g. team of 3 needs three levels)
+The 2D MonoGame modified by Jose Gomes. The player will move his character around the map trying to pick up coins so he can try a new high score. Meanwhile he has to dodge dangerous asteroids that will kill him on touch and some angry dogs that will hurt the character taking 20% of its life per touch. The main goal is to achieve the highest score possible without dying.   
+
+The game (v0.1) must contain the following general features:
+
+1. Spawn asteroids in random horizontal coordinates.
+2. The player must dodge all asteroids otherwise dies instantly.   
+3. Spawn random enemies and coins around the map.
+4. The player loses 20 health points by touching the enemies.
+5. The character will get 50 points per kill and 100 points per coin.
+6. The player will have 3 lives to try his best and make new high scores.
+7. The character can kill the dogs by shooting at them. 
 
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
