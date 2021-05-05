@@ -24,6 +24,7 @@ The game (v0.1) must contain the following general features:
 5. The character will get 50 points per kill and 100 points per coin.
 6. The player will have 3 lives to try his best and make new high scores.
 7. The character can defeat the dogs by shooting at them. 
+8. Store high scores.
 
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
